@@ -15,7 +15,7 @@ Este curso é voltado para iniciantes e foi preparado com uma abordagem simples 
 - O que é Node.js
 - Como instalar e configurar o ambiente
 - Criando o primeiro projeto Node.js
-- [📄 Ver conteúdo da aula](README_Aula_1_Node_Express.md)
+- [📄 Ver conteúdo da aula](Aula-1-–-Introdução-ao-Backend-e-ao-Node.js)
 
 ### 🚧 Aula 2 – Criando o primeiro servidor com Express *(em breve)*
 
