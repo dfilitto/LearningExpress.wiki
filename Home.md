@@ -1,3 +1,4 @@
+
 Welcome to the LearningExpress wiki!
 
 # 📘 Curso Introdutório de Backend com Node.js e Express
@@ -10,14 +11,9 @@ Este curso é voltado para iniciantes e foi preparado com uma abordagem simples 
 
 ## 📅 Aulas do Curso
 
-### ✅ Aula 1 – Introdução ao Backend e ao Node.js
-- O que é backend
-- O que é Node.js
-- Como instalar e configurar o ambiente
-- Criando o primeiro projeto Node.js
-- [📄 Ver conteúdo da aula](Aula-1-–-Introdução-ao-Backend-e-ao-Node.js)
-
-### 🚧 Aula 2 – Criando o primeiro servidor com Express *(em breve)*
+- [Aula 1 – Criando um Servidor com Express](Aula-1-Criando-um-Servidor-com-Express)
+- [Aula 2 – Explorando Rotas no Express](Aula-2-Explorando-Rotas-no-Express)
+- [Aula 3 – Servindo Páginas HTML com Express](Aula-3-Servindo-Páginas-HTML-com-Express)
 
 ### 🚧 Aula 3 – Rotas e Métodos HTTP *(em breve)*
 
